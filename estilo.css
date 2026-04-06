@@ -61,8 +61,8 @@ body {
 
 /* imagem Neymar */
 .card img {
-  background-image: url('./assets/Neymar-meme.jpeg');
-  width: 250px;
+  background-image: url('./assets/N');
+  width: 270px;
   object-fit: cover;
   position: absolute;
   left: 50%;
